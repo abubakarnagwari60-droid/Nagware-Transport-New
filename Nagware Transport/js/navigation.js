@@ -38,7 +38,7 @@ if (menuToggle && navLinks) {
 // ACTIVE NAVIGATION
 // ========================================
 if (navLinks && "IntersectionObserver" in window) {
-    const observedSections = document.querySelectorAll("#home, #about, #solutions, #services, #contact");
+    const observedSections = document.querySelectorAll("#home, #about, #solutions, #services, #gallery, #leadership, #contact");
     const observer = new IntersectionObserver(entries => {
         const visible = entries
             .filter(entry => entry.isIntersecting)
